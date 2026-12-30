@@ -1,0 +1,25 @@
+{
+  "best_model": "Logistic Regression",
+  "dataset_size": 3000,
+  "churn_rate": 0.4533,
+  "comparison": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.7383,
+      "ROC_AUC": 0.8162,
+      "F1_Score": 0.713
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.7317,
+      "ROC_AUC": 0.809,
+      "F1_Score": 0.7013
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.7417,
+      "ROC_AUC": 0.8053,
+      "F1_Score": 0.7145
+    }
+  ]
+}
